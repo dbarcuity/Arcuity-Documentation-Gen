@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "postToolUse": [
+      {
+        "matcher": {
+          "toolName": "Bash",
+          "commandPattern": "^git commit"
+        },
+        "hooks": [
+          {
+            "type": "command",
+            "command": "scripts/update-commit-report.sh \"$TOOL_INPUT\""
+          }
+        ]
+      }
+    ]
+  }
+}
