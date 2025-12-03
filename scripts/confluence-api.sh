@@ -1,5 +1,6 @@
 #!/bin/bash
 # Confluence Cloud API Integration Script
+# Version: 1.0.0
 #
 # Required environment variables:
 #   CONFLUENCE_DOMAIN    - Your Atlassian domain (e.g., yourcompany.atlassian.net)
