@@ -1,6 +1,7 @@
 #!/bin/bash
 # Confluence Cloud API Integration Script
-# Version: 1.0.0
+# Version: 1.1.0
+# Note: For markdown sync, prefer using Mark (https://github.com/kovetskiy/mark)
 #
 # Required environment variables:
 #   CONFLUENCE_DOMAIN    - Your Atlassian domain (e.g., yourcompany.atlassian.net)

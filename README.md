@@ -1,4 +1,4 @@
-<!-- Space: ${CONFLUENCE_SPACE} -->
+<!-- Space: DOCS -->
 <!-- Title: Arcuity Documentation Generator -->
 
 # Arcuity Documentation Generator
